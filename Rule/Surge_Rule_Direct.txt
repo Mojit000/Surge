@@ -16,6 +16,10 @@ DOMAIN-KEYWORD,blackmagic
 DOMAIN,ilovelang.com
 # koofr网盘
 DOMAIN-SUFFIX,app.koofr.net
+# Parallels Desktop
+PROCESS-NAME,"/Applications/Parallels Desktop.app/"
+// Send to Kindle
+DOMAIN,kd.amazon.com
 # BD影视
 DOMAIN-SUFFIX,bdjuhe.com
 # 钉钉（海外版）
