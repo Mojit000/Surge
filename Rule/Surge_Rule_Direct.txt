@@ -1,6 +1,7 @@
 # 手动规则: 以下规则优先级最高 不参与规则数量统计
 
-# 修复微信发不了照片
+# 守候网络订阅更新
+DOMAIN,sub1.sntp.me
 # 纯想Space
 DOMAIN-SUFFIX,chunxiang.space
 # BT4G
