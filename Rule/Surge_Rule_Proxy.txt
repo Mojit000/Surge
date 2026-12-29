@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,bt4gprx.com
 DOMAIN-SUFFIX,katcr.to
 DOMAIN-KEYWORD,kickass
 # koofr网盘
-DOMAIN-SUFFIX,app.koofr.net
+DOMAIN,app.koofr.net
 # UpNote
 DOMAIN-SUFFIX,getupnote.com
 # Others
