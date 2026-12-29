@@ -37,3 +37,6 @@ DOMAIN,cfstream.lilyya.top
 
 # Pornhub
 DOMAIN,tv.000115.xyz
+
+# 观澜
+DOMAIN,emby.guanlan.org
