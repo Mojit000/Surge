@@ -1,8 +1,8 @@
 # NAME: Rule_Emby_Direct.list
 # POLICY: Direct
 
-# DHR
-DOMAIN,vip.qmeng.top
+# Lily
+DOMAIN-SUFFIX,lilyemby.cc
 
 # SNTP
 DOMAIN,s3.array2026.com
